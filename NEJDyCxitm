@@ -1,0 +1,19 @@
+import random
+
+my_list = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+random.shuffle(my_list)
+print(my_list)
+
+for i in range(10):
+    random_number = random.randint(1, 100)
+    if random_number % 2 == 0:
+        print(f"{random_number} is even")
+    else:
+        print(f"{random_number} is odd")
+
+random_string = ''
+for _ in range(10):
+    random_char = chr(random.randint(65, 90))
+    random_string += random_char
+
+print(random_string)
